@@ -32,6 +32,18 @@ interface BlogPost {
 
 const blogPosts: BlogPost[] = [
   {
+  "id": "colombo-airport-to-ella-private-transfer",
+  "title": "Colombo Airport to Ella Private Transfer: 2027 Cost & Route",
+  "excerpt": "Plan your Colombo Airport (CMB) to Ella private transfer. Compare 2027 route times, scenic stops, vehicle options, and booking tips for a smooth hill drive.",
+  "category": "cost",
+  "categoryLabel": "Transfer & Route Guide",
+  "image": "/images/tour-ella.jpg",
+  "date": "December 2026",
+  "readTime": "8 min read",
+  "author": "Kasun Perera",
+  "featured": false
+},
+  {
   "id": "sri-lanka-family-holiday-private-driver",
   "title": "Sri Lanka with Kids: Private Family Van & Safe Safari Itinerary",
   "excerpt": "Stress-free Sri Lanka family holidays with a private driver. Child car seats, spacious Toyota KDH vans, kid-safe safaris, and family resorts.",
