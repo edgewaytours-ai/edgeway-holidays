@@ -27,6 +27,91 @@ export interface BlogPost {
 
 export const blogPostsData: BlogPost[] = [
   {
+  "slug": "colombo-airport-to-bentota-private-transfer",
+  "title": "Colombo Airport to Bentota Transfer: Highway Time & Guide",
+  "metaTitle": "Colombo Airport to Bentota Transfer (2027 Guide)",
+  "metaDescription": "Fastest Colombo Airport (CMB) to Bentota private transfer guide for 2027. Learn Southern Expressway times, vehicle options, resort drop-offs, and tips.",
+  "category": "cost",
+  "categoryLabel": "Transfer & Route Guide",
+  "image": "/images/exp-beach.jpg",
+  "date": "December 2026",
+  "readTime": "7 min read",
+  "author": "Pradeep Wickramasinghe",
+  "authorRole": "South Coast Transfer Specialist",
+  "featured": false,
+  "content": {
+    "intro": "Bentota and neighboring Beruwala and Ahungalla are among the closest golden-sand beach resorts to Bandaranaike International Airport (CMB), making them a favorite first or final stop for families, honeymooners, and luxury resort guests. Thanks to Sri Lanka's connected expressway network, you no longer have to crawl through coastal town traffic along the old Galle Road. A direct Colombo Airport to Bentota private transfer gets you from the arrivals hall to your beachfront resort in under two hours. This guide covers the expressway route, realistic travel times, vehicle choices, cost factors, and nearby highlights.",
+    "sections": [
+      {
+        "heading": "1. Expressway Route and Realistic Travel Time from CMB to Bentota",
+        "body": "The distance between Bandaranaike International Airport (Katunayake) and Bentota is approximately 105 to 110 kilometers via the expressway network. Using the linked highways cuts the journey almost in half compared to the old coastal road.",
+        "list": [
+          "Fastest Highway Route (Approx. 1 hour 40 minutes to 2 hours): Depart CMB onto the Katunayake Expressway (E03), connect seamlessly onto the Outer Circular Highway (E02) around Colombo, and continue south on the Southern Expressway (E01) to the Welipenna Interchange, followed by a 20-minute scenic rural drive into Bentota.",
+          "Old Coastal Galle Road (A2) Route (Approx. 3–3.5 hours): Passes directly through central Colombo, Mount Lavinia, Panadura, and Kalutara with heavy urban traffic. Only worth considering if you specifically want to stop in Colombo city along the way.",
+          "Nearby Resort Drop-Offs: From the Welipenna or Kurundugahahetekma exits, Beruwala is roughly 25 minutes away, Bentota is 20 minutes, Induruwa is 25 minutes, and Ahungalla is about 25 to 30 minutes."
+        ]
+      },
+      {
+        "heading": "2. Why a Private Transfer Beats Trains and Ride-Hailing Apps for Bentota",
+        "body": "After an overnight flight, convenience and guaranteed vehicle size matter most—especially when heading to spread-out beach resorts along the Bentota peninsula.",
+        "list": [
+          "Guaranteed Meet-and-Greet at Arrivals: Your driver monitors your flight status, waits in the official arrival lobby with a name sign, and helps load suitcases directly into the car.",
+          "Expressway-Ready Vehicles: Some budget ride-hailing cars hesitate to take expressway routes or charge unexpected return tolls, whereas a pre-booked private transfer agrees on the full expressway route upfront.",
+          "Train Limitations: The scenic coastal train runs from Colombo Fort to Bentota, but getting from CMB to Colombo Fort Station with heavy luggage adds at least an hour plus a second transfer from Bentota Station to your resort."
+        ]
+      },
+      {
+        "heading": "3. What Affects Your Colombo Airport to Bentota Transfer Cost",
+        "body": "Understanding the components of a fair transfer quote makes it easy to compare options and avoid surprises on arrival.",
+        "list": [
+          "Vehicle Category: Standard sedans (Toyota Prius, Axio, or Honda Grace) are ideal for couples with two medium suitcases. Families of 3 to 6 or guests with golf bags, strollers, or large suitcases should reserve a Toyota KDH van.",
+          "Expressway Tolls: Confirm that all three expressway segments (E03, E02, and E01 to Welipenna) are included in your quoted fare.",
+          "Late-Night or Early-Morning Arrivals: Licensed airport transfer operators operate 24/7 with flight tracking, so confirm whether your quote already covers night arrivals with no hidden after-hours surcharges.",
+          "Child Safety Seats: Request sanitized infant or booster seats when booking with Edgeway Holidays and Tours so they are installed before pickup."
+        ]
+      },
+      {
+        "heading": "4. Top Attractions Around Bentota Once You Arrive",
+        "body": "If you are spending two to four days in Bentota at the start or end of your Sri Lanka holiday, having a local driver on hand makes exploring the surrounding southwest coast effortless.",
+        "list": [
+          "Brief Garden by Bevis Bawa: A lush, sculptural tropical garden estate hidden 15 minutes inland from Bentota beach.",
+          "Lunuganga Estate: The famous country estate of celebrated Sri Lankan architect Geoffrey Bawa, overlooking Dedduwa Lake.",
+          "Madu Ganga Mangrove River Safari: A tranquil boat excursion near Balapitiya exploring cinnamon islands and mangrove tunnels.",
+          "Kosgoda Sea Turtle Conservation Hatchery: Located just south of Bentota, offering an educational visit popular with families.",
+          "Galle Dutch Fort Day Trip: Only about an hour south along the Southern Expressway, easy to combine as a half-day or full-day excursion."
+        ]
+      },
+      {
+        "heading": "5. Smooth Airport Pickup Checklist for Bentota Guests",
+        "body": "Follow these quick steps at Bandaranaike International Airport so you reach the beach without delay.",
+        "list": [
+          "Send Your Flight Number and Resort Name: Some resorts sit on the northern bank of the Bentota River (Aluthgama/Beruwala side) while others sit on the southern peninsula—sharing the exact hotel name ensures the fastest exit.",
+          "Pick Up Cash and a Local SIM at CMB: ATMs, licensed currency exchange counters, and Dialog/Mobitel tourist SIM kiosks are all located right after customs in the arrivals lobby.",
+          "Keep Swimwear Accessible: If you arrive before 2:00 PM hotel check-in, most Bentota resorts gladly store your luggage and invite you to use the pool or beachfront restaurant while your room is prepared."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "How long does it take to get from Colombo Airport to Bentota by car?",
+        "a": "Via the Katunayake Expressway, Outer Circular Highway, and Southern Expressway (exiting at Welipenna), the drive from CMB to Bentota takes approximately 1 hour 40 minutes to 2 hours."
+      },
+      {
+        "q": "Is it safe to travel from Colombo Airport to Bentota at night?",
+        "a": "Yes. Because most of the journey runs on modern, well-lit dual-carriageway expressways, arriving at night and transferring straight to Bentota is smooth, safe, and even faster due to lighter traffic."
+      },
+      {
+        "q": "Can my driver also take us from Bentota to Galle, Yala, or Ella later in the trip?",
+        "a": "Yes. Edgeway Holidays and Tours offers both direct airport transfers to Bentota and multi-day private chauffeur tours continuing onward to Galle, Mirissa, Yala, Udawalawe, or Ella."
+      },
+      {
+        "q": "Do I need a van or a car for a family of four going to Bentota?",
+        "a": "For a family of four with standard holiday suitcases, a Toyota KDH van is strongly recommended over a sedan so everyone has comfortable legroom and all luggage fits securely in the boot."
+      }
+    ]
+  }
+},
+  {
   "slug": "colombo-airport-to-kandy-private-taxi",
   "title": "Colombo Airport to Kandy Private Taxi: 2027 Route & Stops",
   "metaTitle": "Colombo Airport to Kandy Private Taxi (2027 Guide)",

@@ -32,6 +32,18 @@ interface BlogPost {
 
 const blogPosts: BlogPost[] = [
   {
+  "id": "colombo-airport-to-bentota-private-transfer",
+  "title": "Colombo Airport to Bentota Transfer: Highway Time & Guide",
+  "excerpt": "Fastest Colombo Airport (CMB) to Bentota private transfer guide for 2027. Learn Southern Expressway times, vehicle options, resort drop-offs, and tips.",
+  "category": "cost",
+  "categoryLabel": "Transfer & Route Guide",
+  "image": "/images/exp-beach.jpg",
+  "date": "December 2026",
+  "readTime": "7 min read",
+  "author": "Pradeep Wickramasinghe",
+  "featured": false
+},
+  {
   "id": "colombo-airport-to-kandy-private-taxi",
   "title": "Colombo Airport to Kandy Private Taxi: 2027 Route & Stops",
   "excerpt": "Everything you need to know about booking a Colombo Airport (CMB) to Kandy private taxi in 2027: travel time, Central Expressway route, stops, and tips.",
