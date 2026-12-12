@@ -27,6 +27,89 @@ export interface BlogPost {
 
 export const blogPostsData: BlogPost[] = [
   {
+  "slug": "ella-to-mirissa-yala-private-transfer",
+  "title": "Ella to Mirissa & Yala Private Transfer: Route & Safari Stop",
+  "metaTitle": "Ella to Mirissa & Yala Private Transfer (2027 Guide)",
+  "metaDescription": "Travel seamlessly from Ella to Mirissa, Weligama, or Hiriketiya by private car. Compare direct drive times vs. adding an Udawalawe or Yala safari en route.",
+  "category": "cost",
+  "categoryLabel": "Transfer & Route Guide",
+  "image": "/images/dest-mirissa.jpg",
+  "date": "December 2026",
+  "readTime": "8 min read",
+  "author": "Kasun Perera",
+  "authorRole": "Senior Route & Transfer Coordinator",
+  "featured": false,
+  "content": {
+    "intro": "Moving from the cool misty mountains of Ella down to the palm-fringed surf beaches of Mirissa, Weligama, Hiriketiya, or Galle is one of the most popular transitions on any Sri Lanka itinerary. Yet there is no train line connecting the hill country to the south coast, and local bus connections require multiple changes in Wellawaya and Matara. Booking an Ella to Mirissa private transfer not only turns a complicated travel day into a smooth three-and-a-half-hour drive, it also lets you slot a bucket-list wildlife safari in Udawalawe or Yala right into the journey without backtracking.",
+    "sections": [
+      {
+        "heading": "1. Direct Drive Distance, Route, and Travel Time (Ella to South Coast)",
+        "body": "Descending from Ella through the dramatic Ella Gap to the southern plains takes you from highland tea estates to tropical coastline in a single morning. Using the extended Southern Expressway (E01) from Mattala or Barawakumbuka keeps the final stretch fast and comfortable.",
+        "list": [
+          "Ella to Mirissa Direct (Approx. 175–185 km | 3.5–4 hours): Descend via Ella–Wellawaya Road past Ravana Falls, continue through Thanamalwila or Buttala toward the Southern Expressway, and exit at Godagama (Matara) for the short coastal hop to Mirissa.",
+          "Ella to Hiriketiya / Tangalle Direct (Approx. 145–160 km | 3–3.5 hours): Slightly shorter than Mirissa, exiting earlier toward Tangalle and Dikwella.",
+          "Ella to Weligama / Ahangama / Galle Direct (Approx. 185–210 km | 3.5–4.5 hours): Stay on the Southern Expressway past Matara to the Imaduwa or Pinnaduwa exits for Weligama, Ahangama, Unawatuna, or Galle Fort.",
+          "Ella to Tissamaharama / Yala Gate (Approx. 95–105 km | 2–2.5 hours): A quick scenic descent if you plan to stay overnight near Yala National Park before heading to the beach the following day."
+        ]
+      },
+      {
+        "heading": "2. How to Add an Udawalawe or Yala Safari Along the Way",
+        "body": "One of the smartest itinerary hacks in Sri Lanka is combining your Ella-to-South-Coast transfer with an afternoon wildlife safari. Your private driver safeguards your suitcases inside the locked vehicle while you board a 4x4 safari jeep.",
+        "list": [
+          "Option A — Ella to Mirissa via Udawalawe National Park (Best for Elephants): Depart Ella around 8:30 AM, stop at Ravana Falls, arrive at Udawalawe by 11:30 AM, visit the Udawalawe Elephant Transit Home for the 12:00 PM milk feeding, take a 2:00 PM to 5:30 PM private jeep safari (famous for guaranteed wild elephant herds), and continue 2 hours down to Mirissa or Hiriketiya by evening.",
+          "Option B — Ella to Mirissa via Yala National Park (Best for Leopards & Sloth Bears): Depart Ella early, arrive in Tissamaharama around midday, join an afternoon Yala Block 1 or Block 5 jeep safari (2:00 PM to 6:00 PM), and either stay one night near Yala or continue 2 to 2.5 hours to your south coast hotel afterward.",
+          "Why Udawalawe Works Best for Same-Day Transfers: Udawalawe sits closer to the direct highway corridor to Mirissa and offers open savanna visibility all afternoon, whereas Yala is even more rewarding when you stay overnight for a 6:00 AM sunrise game drive."
+        ]
+      },
+      {
+        "heading": "3. Scenic Photo Stops Between Ella and the Southern Plains",
+        "body": "Even if you skip a full safari, the descent from Ella offers several quick, memorable roadside stops that add minimal time to your transfer.",
+        "list": [
+          "Ravana Falls (15 minutes from Ella): A dramatic tiered waterfall right next to the Ella–Wellawaya road where you can pause for quick photos.",
+          "Buduruwagala Ancient Rock Carvings (Near Wellawaya): A peaceful 10th-century Mahayana Buddhist temple featuring a 15-meter standing Buddha carved into a granite cliff face, tucked just off the main road.",
+          "Diyaluma Falls Viewpoint (Optional Detour): For travelers who enjoy waterfalls, Upper Diyaluma requires extra hiking time, while the lower roadside viewpoint can be viewed on a short detour toward Koslanda."
+        ]
+      },
+      {
+        "heading": "4. Cost Factors and Vehicle Tips for the Ella–Mirissa Leg",
+        "body": "Rates for an Ella to Mirissa private transfer vary based on vehicle class, whether you include a safari waiting window, and expressway tolls.",
+        "list": [
+          "Direct Transfer vs. Safari Stopover: A straight point-to-point transfer is billed strictly on distance and vehicle type. Adding a 3-to-4-hour Udawalawe or Yala safari waiting window adds modest driver waiting time, while the 4x4 safari jeep and national park entrance tickets are priced separately.",
+          "Luggage & Surfboard Space: If you are heading to Weligama or Hiriketiya with surfboards or multiple large bags, book a Toyota KDH van rather than a sedan.",
+          "Confirm Expressway Inclusion: Make sure your quote includes Southern Expressway tolls so your driver takes the faster highway rather than congested coastal towns."
+        ]
+      },
+      {
+        "heading": "5. Best Departure Time from Ella",
+        "body": "Timing your departure from Ella makes the difference between a relaxed beach arrival and driving in the dark.",
+        "list": [
+          "For a Direct Beach Transfer: Leave Ella between 9:00 AM and 10:30 AM after breakfast. You will reach Mirissa, Weligama, or Hiriketiya right around 1:30 PM to 2:30 PM—perfect for hotel check-in and an afternoon swim.",
+          "For an En-Route Udawalawe Safari: Leave Ella by 8:30 AM so you have time for a relaxed lunch and the Elephant Transit Home before entering the park for the afternoon game drive.",
+          "Avoid Late-Afternoon Departures: Leaving Ella after 3:00 PM means descending mountain curves near sunset and arriving at the south coast after dark."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is there a direct train from Ella to Mirissa or Galle?",
+        "a": "No. Sri Lanka's hill-country railway terminates at Badulla and does not connect to the south coast. To travel from Ella to Mirissa, Weligama, Hiriketiya, or Galle, a private car or van transfer is the fastest and most direct option."
+      },
+      {
+        "q": "How long is the drive from Ella to Mirissa?",
+        "a": "A direct private transfer from Ella to Mirissa takes approximately 3.5 to 4 hours via Wellawaya and the Southern Expressway, depending on traffic and brief stops."
+      },
+      {
+        "q": "Can my luggage stay safely in the car during an Udawalawe or Yala safari?",
+        "a": "Yes. When you book an en-route safari transfer with Edgeway Holidays and Tours, your private chauffeur stays with the locked vehicle at the park entrance area while you explore in a dedicated 4x4 safari jeep."
+      },
+      {
+        "q": "Which safari is better between Ella and Mirissa: Udawalawe or Yala?",
+        "a": "Udawalawe is ideal for a same-day transfer stop because it lies closer to the direct route and offers near-guaranteed wild elephant sightings. Yala is best if you are keen on spotting Sri Lankan leopards and can stay one night nearby for an early morning safari."
+      }
+    ]
+  }
+},
+  {
   "slug": "colombo-airport-to-bentota-private-transfer",
   "title": "Colombo Airport to Bentota Transfer: Highway Time & Guide",
   "metaTitle": "Colombo Airport to Bentota Transfer (2027 Guide)",

@@ -32,6 +32,18 @@ interface BlogPost {
 
 const blogPosts: BlogPost[] = [
   {
+  "id": "ella-to-mirissa-yala-private-transfer",
+  "title": "Ella to Mirissa & Yala Private Transfer: Route & Safari Stop",
+  "excerpt": "Travel seamlessly from Ella to Mirissa, Weligama, or Hiriketiya by private car. Compare direct drive times vs. adding an Udawalawe or Yala safari en route.",
+  "category": "cost",
+  "categoryLabel": "Transfer & Route Guide",
+  "image": "/images/dest-mirissa.jpg",
+  "date": "December 2026",
+  "readTime": "8 min read",
+  "author": "Kasun Perera",
+  "featured": false
+},
+  {
   "id": "colombo-airport-to-bentota-private-transfer",
   "title": "Colombo Airport to Bentota Transfer: Highway Time & Guide",
   "excerpt": "Fastest Colombo Airport (CMB) to Bentota private transfer guide for 2027. Learn Southern Expressway times, vehicle options, resort drop-offs, and tips.",
