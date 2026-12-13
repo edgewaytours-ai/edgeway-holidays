@@ -32,6 +32,18 @@ interface BlogPost {
 
 const blogPosts: BlogPost[] = [
   {
+  "id": "colombo-airport-to-trincomalee-private-transfer",
+  "title": "Colombo Airport to Trincomalee Transfer: East Coast Guide",
+  "excerpt": "Plan your Colombo Airport (CMB) to Trincomalee & Nilaveli private transfer for May–September. Route time, Habarana stops, vehicle tips, and East Coast advice.",
+  "category": "guide",
+  "categoryLabel": "East Coast Travel",
+  "image": "/images/dest-trinco.jpg",
+  "date": "December 2026",
+  "readTime": "7 min read",
+  "author": "Ruwan Senanayake",
+  "featured": false
+},
+  {
   "id": "ella-to-mirissa-yala-private-transfer",
   "title": "Ella to Mirissa & Yala Private Transfer: Route & Safari Stop",
   "excerpt": "Travel seamlessly from Ella to Mirissa, Weligama, or Hiriketiya by private car. Compare direct drive times vs. adding an Udawalawe or Yala safari en route.",

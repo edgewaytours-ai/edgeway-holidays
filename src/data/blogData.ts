@@ -27,6 +27,88 @@ export interface BlogPost {
 
 export const blogPostsData: BlogPost[] = [
   {
+  "slug": "colombo-airport-to-trincomalee-private-transfer",
+  "title": "Colombo Airport to Trincomalee Transfer: East Coast Guide",
+  "metaTitle": "Colombo Airport to Trincomalee Transfer (2027 Guide)",
+  "metaDescription": "Plan your Colombo Airport (CMB) to Trincomalee & Nilaveli private transfer for May–September. Route time, Habarana stops, vehicle tips, and East Coast advice.",
+  "category": "guide",
+  "categoryLabel": "East Coast Travel",
+  "image": "/images/dest-trinco.jpg",
+  "date": "December 2026",
+  "readTime": "7 min read",
+  "author": "Ruwan Senanayake",
+  "authorRole": "Island Route Specialist",
+  "featured": false,
+  "content": {
+    "intro": "From May through September, when the southwest monsoon brings choppy seas to Mirissa and Galle, Sri Lanka's East Coast shines with calm turquoise waters, clear snorkeling visibility, and sunny skies. Trincomalee, Nilaveli, and Uppuveli are the crown jewels of this summer beach season. Because Trincomalee sits roughly 240 kilometers northeast of Bandaranaike International Airport (CMB), planning your Colombo Airport to Trincomalee private transfer properly ensures a comfortable cross-island journey—and opens the door to effortless Cultural Triangle stops along the way.",
+    "sections": [
+      {
+        "heading": "1. Distance, Route, and Driving Time from CMB to Trincomalee",
+        "body": "The cross-island drive from Katunayake (CMB) to Trincomalee, Uppuveli, or Nilaveli follows smooth, flat dry-zone highways for most of the journey, making it surprisingly relaxing compared to winding hill-country routes.",
+        "list": [
+          "Primary Route via Kurunegala, Dambulla, and Habarana (Approx. 235–250 km | 5–5.5 hours): Head northeast from CMB via the Central Expressway (Mirigama–Kurunegala section) to Dambulla and Habarana, then take the A6 highway straight through Kantalai to Trincomalee.",
+          "Uppuveli & Nilaveli Extension: Uppuveli Beach lies 10 minutes north of Trincomalee town, while Nilaveli Beach (the launch point for Pigeon Island National Park) is roughly 25 minutes north.",
+          "Road Quality & Comfort: Unlike the Ella drive, the Trincomalee highway has almost no hairpin mountain curves, making it comfortable for families, older travelers, and anyone prone to motion sickness."
+        ]
+      },
+      {
+        "heading": "2. Should You Drive Straight to Trincomalee or Break the Journey in Sigiriya?",
+        "body": "Because the highway to Trincomalee passes right through Dambulla and Habarana—the very heart of Sri Lanka's Cultural Triangle—you have two smart ways to structure your transfer.",
+        "list": [
+          "Direct Transfer (Best for Morning Arrivals): If your flight lands at CMB between 6:00 AM and 11:00 AM, a direct private transfer gets you to Uppuveli or Nilaveli in time for sunset drinks by the ocean.",
+          "Cultural Triangle Split (Best for Sightseeing & Evening Arrivals): Stop for 1 to 2 nights in Sigiriya or Habarana (only 3.5 hours from CMB). Climb Sigiriya Lion Rock or Pidurangala, visit Dambulla Cave Temple, or take a Minneriya elephant safari, then complete the easy 2-hour final drive to Trincomalee Beach.",
+          "Pasikudah Alternative: If your resort is in Pasikudah rather than Trincomalee, the route splits at Habarana toward Polonnaruwa and takes roughly 5.5 to 6 hours total from CMB."
+        ]
+      },
+      {
+        "heading": "3. Best Quick Stops Along the CMB to Trincomalee Highway",
+        "body": "Adding a short lunch or heritage stop keeps a five-hour cross-island transfer enjoyable without delaying your beach check-in.",
+        "list": [
+          "Dambulla Royal Cave Temple: Located directly on the main highway roughly 3.5 hours from CMB, featuring five ancient painted Buddhist caves perched on a rocky outcrop.",
+          "Habarana Junction Restaurants: The ideal midpoint for a clean, relaxed Sri Lankan rice-and-curry lunch or coffee break before the quiet forested stretch to Kantalai.",
+          "Kantalai Tank Scenic Drive: A peaceful stretch alongside a historic irrigation reservoir where you often spot water birds and occasionally wild elephants near the forest edge at dusk."
+        ]
+      },
+      {
+        "heading": "4. Vehicle Choice, Wildlife Caution, and Cost Factors",
+        "body": "Choosing a licensed private driver who knows the dry-zone highway between Habarana and Trincomalee is essential for both comfort and road safety.",
+        "list": [
+          "Vehicle Comfort for Long Flat Highways: Hybrid sedans work smoothly for 1 to 2 travelers, while a Toyota KDH van gives families and dive/snorkel groups ample room to stretch out over a 5-hour drive.",
+          "Wildlife Crossing Awareness: The forested A6 stretch between Habarana and Kantalai is known for occasional wild elephant crossings near dusk and after dark. Experienced local chauffeurs drive defensively and avoid speeding on unlit sections.",
+          "What Your Quote Covers: Verify that fuel, Central Expressway tolls, airport parking, flight monitoring, and exact beach resort drop-off (Uppuveli vs. Nilaveli) are all included upfront."
+        ]
+      },
+      {
+        "heading": "5. Top Things to Do Once You Reach Trincomalee",
+        "body": "Trincomalee blends quiet East Coast beaches with deep maritime and Hindu heritage.",
+        "list": [
+          "Pigeon Island National Park: A short boat ride from Nilaveli Beach for coral reef snorkeling alongside blacktip reef sharks and sea turtles.",
+          "Koneswaram Temple & Fort Frederick: A dramatic cliffside Hindu temple perched above Swami Rock with sweeping Indian Ocean views and free-roaming spotted deer.",
+          "Whale & Dolphin Watching (May–September): Morning boat trips off Trincomalee's deep natural harbor frequently spot spinner dolphins and seasonal blue or sperm whales."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "How long does a private transfer from Colombo Airport to Trincomalee take?",
+        "a": "The drive from Bandaranaike International Airport (CMB) to Trincomalee or Uppuveli typically takes 5 to 5.5 hours via Kurunegala, Dambulla, and Habarana. Reaching Nilaveli Beach adds about 20 minutes."
+      },
+      {
+        "q": "When is the best time of year to visit Trincomalee and Nilaveli?",
+        "a": "The prime dry season for Trincomalee and Sri Lanka's East Coast runs from May to September, when seas are calm and sunny while the southwest coast experiences monsoon rain."
+      },
+      {
+        "q": "Can I stop at Sigiriya or Dambulla on the way from Colombo Airport to Trincomalee?",
+        "a": "Yes. Both Dambulla Cave Temple and Sigiriya lie right along the Habarana corridor. You can make a short daytime stop or split the transfer with an overnight stay in Sigiriya."
+      },
+      {
+        "q": "Is there a train from Colombo to Trincomalee?",
+        "a": "There is a train service from Colombo Fort to Trincomalee, including an overnight mail train, but it takes 8 to 9 hours plus an airport-to-station taxi. A private transfer is faster, air-conditioned, and drops you directly at your beach hotel."
+      }
+    ]
+  }
+},
+  {
   "slug": "ella-to-mirissa-yala-private-transfer",
   "title": "Ella to Mirissa & Yala Private Transfer: Route & Safari Stop",
   "metaTitle": "Ella to Mirissa & Yala Private Transfer (2027 Guide)",
