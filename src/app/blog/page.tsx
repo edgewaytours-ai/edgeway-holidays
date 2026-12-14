@@ -32,6 +32,18 @@ interface BlogPost {
 
 const blogPosts: BlogPost[] = [
   {
+  "id": "sri-lanka-7-day-itinerary-private-driver",
+  "title": "Sri Lanka 7-Day Itinerary with a Private Driver (2027 Guide)",
+  "excerpt": "Make the most of one week in Sri Lanka with this day-by-day 7-day private driver itinerary covering Sigiriya, Kandy, Ella's scenic train, safari, and coast.",
+  "category": "itinerary",
+  "categoryLabel": "Itineraries & Routes",
+  "image": "/images/exp-multiday.jpg",
+  "date": "December 2026",
+  "readTime": "9 min read",
+  "author": "Ruwan Senanayake",
+  "featured": false
+},
+  {
   "id": "colombo-airport-to-trincomalee-private-transfer",
   "title": "Colombo Airport to Trincomalee Transfer: East Coast Guide",
   "excerpt": "Plan your Colombo Airport (CMB) to Trincomalee & Nilaveli private transfer for May–September. Route time, Habarana stops, vehicle tips, and East Coast advice.",
