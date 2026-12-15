@@ -32,6 +32,18 @@ interface BlogPost {
 
 const blogPosts: BlogPost[] = [
   {
+  "id": "sri-lanka-14-day-grand-island-itinerary",
+  "title": "Sri Lanka 14-Day Itinerary: Culture, Hills, Safari & Coast",
+  "excerpt": "Explore Sri Lanka at an unhurried pace with this 2-week private driver itinerary covering Negombo, Sigiriya, Polonnaruwa, Kandy, Ella, Yala, and the coast.",
+  "category": "itinerary",
+  "categoryLabel": "Itineraries & Routes",
+  "image": "/images/pkg-luxury.jpg",
+  "date": "December 2026",
+  "readTime": "10 min read",
+  "author": "Ruwan Senanayake",
+  "featured": false
+},
+  {
   "id": "sri-lanka-7-day-itinerary-private-driver",
   "title": "Sri Lanka 7-Day Itinerary with a Private Driver (2027 Guide)",
   "excerpt": "Make the most of one week in Sri Lanka with this day-by-day 7-day private driver itinerary covering Sigiriya, Kandy, Ella's scenic train, safari, and coast.",
