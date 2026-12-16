@@ -32,6 +32,18 @@ interface BlogPost {
 
 const blogPosts: BlogPost[] = [
   {
+  "id": "east-coast-sri-lanka-itinerary-may-september",
+  "title": "East Coast Sri Lanka Itinerary (May–Sept): Trinco & Arugam",
+  "excerpt": "Visiting Sri Lanka in May–September? Follow this sunny East Coast itinerary covering Sigiriya, Trincomalee, Nilaveli, Pasikudah, and Arugam Bay.",
+  "category": "itinerary",
+  "categoryLabel": "East Coast Travel",
+  "image": "/images/tour-arugam.jpg",
+  "date": "December 2026",
+  "readTime": "8 min read",
+  "author": "Ruwan Senanayake",
+  "featured": false
+},
+  {
   "id": "sri-lanka-14-day-grand-island-itinerary",
   "title": "Sri Lanka 14-Day Itinerary: Culture, Hills, Safari & Coast",
   "excerpt": "Explore Sri Lanka at an unhurried pace with this 2-week private driver itinerary covering Negombo, Sigiriya, Polonnaruwa, Kandy, Ella, Yala, and the coast.",
