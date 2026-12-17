@@ -32,6 +32,18 @@ interface BlogPost {
 
 const blogPosts: BlogPost[] = [
   {
+  "id": "kandy-to-sigiriya-dambulla-day-trip",
+  "title": "Kandy to Sigiriya & Dambulla Day Trip with Private Driver",
+  "excerpt": "Explore UNESCO Sigiriya Lion Rock and Dambulla Cave Temple on a private day trip from Kandy. Hour-by-hour timing, route tips, and what to wear.",
+  "category": "itinerary",
+  "categoryLabel": "Day Trips & Tours",
+  "image": "/images/tour-sigiriya.jpg",
+  "date": "December 2026",
+  "readTime": "7 min read",
+  "author": "Pradeep Wickramasinghe",
+  "featured": false
+},
+  {
   "id": "east-coast-sri-lanka-itinerary-may-september",
   "title": "East Coast Sri Lanka Itinerary (May–Sept): Trinco & Arugam",
   "excerpt": "Visiting Sri Lanka in May–September? Follow this sunny East Coast itinerary covering Sigiriya, Trincomalee, Nilaveli, Pasikudah, and Arugam Bay.",

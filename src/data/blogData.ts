@@ -27,6 +27,82 @@ export interface BlogPost {
 
 export const blogPostsData: BlogPost[] = [
   {
+  "slug": "kandy-to-sigiriya-dambulla-day-trip",
+  "title": "Kandy to Sigiriya & Dambulla Day Trip with Private Driver",
+  "metaTitle": "Kandy to Sigiriya & Dambulla Day Trip (2027 Guide)",
+  "metaDescription": "Explore UNESCO Sigiriya Lion Rock and Dambulla Cave Temple on a private day trip from Kandy. Hour-by-hour timing, route tips, and what to wear.",
+  "category": "itinerary",
+  "categoryLabel": "Day Trips & Tours",
+  "image": "/images/tour-sigiriya.jpg",
+  "date": "December 2026",
+  "readTime": "7 min read",
+  "author": "Pradeep Wickramasinghe",
+  "authorRole": "Day Tour Coordinator",
+  "featured": false,
+  "content": {
+    "intro": "If you are based in Kandy and short on time, a private day trip north to Sigiriya Rock Fortress and Dambulla Royal Cave Temple lets you experience two of Sri Lanka's most extraordinary UNESCO World Heritage Sites in a single, well-paced day. Because the drive runs straight along the scenic A9 highway through Matale, hiring an air-conditioned private car with a local driver keeps the schedule smooth, lets you beat the midday heat on the fortress stairs, and gets you comfortably back to Kandy by evening.",
+    "sections": [
+      {
+        "heading": "1. Distance and Realistic Travel Time from Kandy to Sigiriya",
+        "body": "Sigiriya lies roughly 90 kilometers north of Kandy along the A9 highway via Matale and Dambulla. While the distance looks modest, Sri Lanka's hill-to-plain road traffic means planning an early start is essential.",
+        "list": [
+          "Kandy to Dambulla: Approximately 72 kilometers (2 to 2.25 hours).",
+          "Dambulla to Sigiriya: Approximately 18 kilometers (25 to 30 minutes).",
+          "Total Driving Time: Around 2.5 hours each way (5 hours round trip), leaving a comfortable 6 to 7 hours for climbing, cave exploration, and a relaxed lunch."
+        ]
+      },
+      {
+        "heading": "2. Recommended Hour-by-Hour Day Trip Schedule",
+        "body": "Starting early from Kandy is the single best way to enjoy Sigiriya before the midday sun turns the stone staircases sweltering and tour buses crowd the Lion's Paw terrace.",
+        "list": [
+          "6:30 AM — Hotel Pickup in Kandy: Depart early while Matale traffic is light (ask your hotel for a takeaway breakfast pack or stop for fresh hoppers along the way).",
+          "9:00 AM — Climb Sigiriya Lion Rock Fortress: Spend 2 to 2.5 hours exploring the symmetrical water gardens, ancient fresco gallery, Mirror Wall, Lion's Paw terrace, and 360-degree summit ruins.",
+          "12:00 PM — Authentic Sri Lankan Village Lunch: Recharge with a freshly cooked rice-and-curry buffet near Sigiriya or Habarana.",
+          "1:45 PM — Dambulla Royal Cave Temple: Drive 25 minutes back south to Dambulla and climb the gentle stone steps to five ancient caves filled with over 150 Buddha statues and vibrant centuries-old ceiling murals.",
+          "3:30 PM — Optional Quick Stop at Sri Muthumariamman Temple (Matale): Admire the colorful towering Dravidian gopuram on your return drive through Matale.",
+          "6:00 PM — Arrive Back at Your Kandy Hotel: Relaxed return before evening dinner."
+        ]
+      },
+      {
+        "heading": "3. Sigiriya First or Dambulla First? Why Order Matters",
+        "body": "Even though Dambulla sits closer to Kandy, visiting Sigiriya first and Dambulla on the return leg is strongly recommended.",
+        "list": [
+          "Cooler Climbing Temperatures: Sigiriya involves roughly 1,200 exposed steps up a sheer granite monolith; tackling it in the morning is far more comfortable than at 2:00 PM.",
+          "Shaded Afternoon Exploration: Dambulla's cave chambers are naturally cool and shaded inside the rock overhang, making them ideal for an early-afternoon visit.",
+          "Optional Pidurangala Swap: If you prefer a quieter, more adventurous hike with the famous panoramic view looking back at Sigiriya Rock, ask your driver to take you to Pidurangala Rock instead."
+        ]
+      },
+      {
+        "heading": "4. What to Wear, Bring, and Avoid on This Day Trip",
+        "body": "Because this excursion combines a physical rock climb with an active Buddhist temple, packing smartly keeps the day comfortable and respectful.",
+        "list": [
+          "Footwear & Attire: Wear breathable athletic clothes and sturdy sneakers for Sigiriya, plus pack a lightweight sarong or shawl to cover shoulders and knees at Dambulla Cave Temple (where shoes are removed at the courtyard).",
+          "Sun Protection & Hydration: Carry at least 1.5 liters of water per person, sunscreen, sunglasses, and a hat for the exposed Sigiriya summit.",
+          "Avoid Unwanted Commission Stops: The Matale highway is lined with tourist spice gardens. Only stop if you genuinely want to visit one, and always feel free to tell your driver you prefer to go straight to Sigiriya and Dambulla."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can I visit both Sigiriya and Dambulla in one day from Kandy?",
+        "a": "Yes. Leaving Kandy around 6:30 AM allows you to climb Sigiriya Rock Fortress in the morning, enjoy lunch nearby, explore Dambulla Cave Temple in the early afternoon, and return to Kandy by around 6:00 PM."
+      },
+      {
+        "q": "Can I also add a Minneriya elephant safari to a Kandy–Sigiriya day trip?",
+        "a": "It is possible if you skip Dambulla Cave Temple and finish the Minneriya afternoon safari around 5:30 PM, though you would not return to Kandy until around 8:30 PM. For a relaxed safari, staying one night in Sigiriya is much better."
+      },
+      {
+        "q": "How physically demanding is the climb up Sigiriya Rock?",
+        "a": "Sigiriya has roughly 1,200 steps including metal stairways anchored to the rock face, with plenty of shaded landings to catch your breath. Most travelers of average fitness complete the round trip comfortably in 2 to 2.5 hours."
+      },
+      {
+        "q": "Are entrance tickets included in a private driver day trip?",
+        "a": "Private vehicle day trips typically cover the air-conditioned car, licensed driver, fuel, and hotel pickup/drop-off, while UNESCO site entrance tickets are paid directly at the official government ticket counters. Edgeway Holidays and Tours provides clear itemized quotes upfront."
+      }
+    ]
+  }
+},
+  {
   "slug": "east-coast-sri-lanka-itinerary-may-september",
   "title": "East Coast Sri Lanka Itinerary (May–Sept): Trinco & Arugam",
   "metaTitle": "East Coast Sri Lanka Itinerary (May–Sept 2027 Guide)",
