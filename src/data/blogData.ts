@@ -27,6 +27,77 @@ export interface BlogPost {
 
 export const blogPostsData: BlogPost[] = [
   {
+  "slug": "sigiriya-vs-pidurangala-rock-climb-guide",
+  "title": "Sigiriya vs Pidurangala Rock: Which Should You Climb?",
+  "metaTitle": "Sigiriya vs Pidurangala Rock: Honest Comparison (2027)",
+  "metaDescription": "Trying to decide between Sigiriya Lion Rock and Pidurangala Rock? Compare views, difficulty, sunrise crowds, history, and how to climb both in one trip.",
+  "category": "culture",
+  "categoryLabel": "Culture & Heritage",
+  "image": "/images/hero-sigiriya.jpg",
+  "date": "December 2026",
+  "readTime": "8 min read",
+  "author": "Ruwan Senanayake",
+  "authorRole": "Cultural Heritage Specialist",
+  "featured": false,
+  "content": {
+    "intro": "Every traveler visiting Sri Lanka's Cultural Triangle faces the same classic dilemma: should you climb the world-famous UNESCO-listed Sigiriya Lion Rock Fortress, hike neighboring Pidurangala Rock for that iconic postcard silhouette of Sigiriya, or do both? Standing barely two kilometers apart in the lush Matale jungle, these two ancient granite monoliths offer completely different experiences. This honest, side-by-side comparison breaks down history, hiking difficulty, sunrise timing, dress codes, and crowd levels so you can make the right call for your itinerary.",
+    "sections": [
+      {
+        "heading": "1. The Core Difference: Royal UNESCO Fortress vs. Natural Summit Viewpoint",
+        "body": "The easiest way to understand the choice is simple: Sigiriya is an extraordinary open-air archaeological museum, whereas Pidurangala is a raw nature hike with the best view of Sigiriya itself.",
+        "list": [
+          "Sigiriya Lion Rock (5th-Century Royal Palace): Built by King Kashyapa in 477 CE, featuring symmetrical hydraulic water gardens, vivid ancient frescoes, the polished Mirror Wall, giant sculpted Lion's Paws, and palace ruins crowning the flat summit.",
+          "Pidurangala Rock (Ancient Forest Monastery & Viewpoint): Historically the monastic sanctuary where Buddhist monks relocated when King Kashyapa fortified Sigiriya. It features a quiet cave temple, a brick reclining Buddha statue, and an unobstructed panoramic summit facing Sigiriya head-on."
+        ]
+      },
+      {
+        "heading": "2. Climbing Difficulty, Stairs, and Safety Compared",
+        "body": "Both climbs take roughly 30 to 45 minutes to reach the top at a steady pace, yet the terrain feels very different underfoot.",
+        "list": [
+          "Sigiriya Terrain: Structured stone steps and securely bolted steel staircases with handrails all the way up (about 1,200 steps total). Suitable for families with older children and travelers who prefer clear railings—though visitors with severe vertigo should note the open spiral and rock-face stairs.",
+          "Pidurangala Terrain: Begins with uneven forest stone steps past the monastery, then finishes with a short 5-to-10-minute boulder scramble over large granite rocks right before the summit. Requires two free hands, grippy sneakers, and basic agility—not ideal in heavy rain or for travelers with knee or mobility limitations."
+        ]
+      },
+      {
+        "heading": "3. Sunrise, Sunset, Crowds, and Opening Hours",
+        "body": "Lighting and crowd levels can transform both climbs. Timing your ascent properly is the secret to enjoying the Cultural Triangle peacefully.",
+        "list": [
+          "Best for Sunrise — Pidurangala Rock: Opens early around 5:00 AM, allowing hikers with headlamps to reach the summit before dawn and watch first light illuminate Sigiriya Rock rising from morning jungle mist.",
+          "Best for Early Morning or Late Afternoon — Sigiriya Lion Rock: Official gates open later than Pidurangala (typically early morning around 6:30–7:00 AM, check local counter times on arrival). Entering right at opening or after 3:00 PM avoids the hottest midday glare and peak tour-bus bottlenecks on the Lion's Paw staircase.",
+          "Crowd Reality: Pidurangala used to be a secret, but sunrise now draws lively crowds too—arriving 45 minutes before sunrise gives you space on the boulders. Sunset at Pidurangala is also magical, provided you carry a torch for the descent."
+        ]
+      },
+      {
+        "heading": "4. Should You Climb Both Sigiriya and Pidurangala?",
+        "body": "If you are staying at least one night in Sigiriya or Habarana, climbing both is genuinely worth it—they complement rather than repeat each other.",
+        "list": [
+          "The Winning Two-Climb Plan: Hike Pidurangala Rock on Day 1 for sunset (or Day 2 at sunrise) to capture the iconic view of Lion Rock framed by jungle canopy, and visit Sigiriya Fortress the next morning right at opening to explore the water gardens, frescoes, and summit palace.",
+          "If You Only Have Time for One: Choose Sigiriya if you love history, architecture, and structured staircases. Choose Pidurangala if you prioritize photography, nature scrambling, sunrise atmosphere, and a lower-budget ticket.",
+          "Dress Code Reminder for Pidurangala: Because you walk directly through an active temple complex at the base of Pidurangala, shoulders and knees must be covered when passing the temple area—carry a lightweight sarong in your daypack."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Which rock gives you the famous photo of Sigiriya rising out of the jungle?",
+        "a": "Pidurangala Rock. Because you are standing on the neighboring monolith looking directly across the treetops, Pidurangala gives you the iconic panoramic view of Sigiriya Lion Rock itself."
+      },
+      {
+        "q": "How long does it take to climb Pidurangala Rock?",
+        "a": "Most hikers reach the summit of Pidurangala in 30 to 40 minutes, allowing about 1.5 to 2 hours total including photo time at the top and a careful descent down the boulder section."
+      },
+      {
+        "q": "Is Pidurangala Rock safe to climb in the dark for sunrise?",
+        "a": "Yes, if you wear closed-toe sneakers with good grip and carry a bright headlamp or flashlight (not just a dim phone light) for the final rocky scramble. Avoid attempting the boulders in heavy rain when granite gets slippery."
+      },
+      {
+        "q": "Do I need a guide for Sigiriya Lion Rock?",
+        "a": "A guide is optional, as the path is clearly marked, but hiring a licensed archaeological guide at the entrance brings King Kashyapa's palace, hydraulic fountains, and ancient frescoes vividly to life."
+      }
+    ]
+  }
+},
+  {
   "slug": "kandy-to-sigiriya-dambulla-day-trip",
   "title": "Kandy to Sigiriya & Dambulla Day Trip with Private Driver",
   "metaTitle": "Kandy to Sigiriya & Dambulla Day Trip (2027 Guide)",

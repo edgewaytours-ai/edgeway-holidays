@@ -32,6 +32,18 @@ interface BlogPost {
 
 const blogPosts: BlogPost[] = [
   {
+  "id": "sigiriya-vs-pidurangala-rock-climb-guide",
+  "title": "Sigiriya vs Pidurangala Rock: Which Should You Climb?",
+  "excerpt": "Trying to decide between Sigiriya Lion Rock and Pidurangala Rock? Compare views, difficulty, sunrise crowds, history, and how to climb both in one trip.",
+  "category": "culture",
+  "categoryLabel": "Culture & Heritage",
+  "image": "/images/hero-sigiriya.jpg",
+  "date": "December 2026",
+  "readTime": "8 min read",
+  "author": "Ruwan Senanayake",
+  "featured": false
+},
+  {
   "id": "kandy-to-sigiriya-dambulla-day-trip",
   "title": "Kandy to Sigiriya & Dambulla Day Trip with Private Driver",
   "excerpt": "Explore UNESCO Sigiriya Lion Rock and Dambulla Cave Temple on a private day trip from Kandy. Hour-by-hour timing, route tips, and what to wear.",
