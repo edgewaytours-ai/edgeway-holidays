@@ -32,6 +32,18 @@ interface BlogPost {
 
 const blogPosts: BlogPost[] = [
   {
+  "id": "yala-vs-udawalawe-vs-wilpattu-safari-guide",
+  "title": "Yala vs Udawalawe vs Wilpattu: Best Sri Lanka Safari Guide",
+  "excerpt": "Compare Yala, Udawalawe, and Wilpattu National Parks in Sri Lanka. Wildlife sightings, jeep crowd levels, best seasons, and which park fits your route.",
+  "category": "wildlife",
+  "categoryLabel": "Wildlife & Safaris",
+  "image": "/images/tour-yala.jpg",
+  "date": "December 2026",
+  "readTime": "8 min read",
+  "author": "Ruwan Senanayake",
+  "featured": false
+},
+  {
   "id": "sigiriya-vs-pidurangala-rock-climb-guide",
   "title": "Sigiriya vs Pidurangala Rock: Which Should You Climb?",
   "excerpt": "Trying to decide between Sigiriya Lion Rock and Pidurangala Rock? Compare views, difficulty, sunrise crowds, history, and how to climb both in one trip.",
