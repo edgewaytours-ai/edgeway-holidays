@@ -32,6 +32,18 @@ interface BlogPost {
 
 const blogPosts: BlogPost[] = [
   {
+  "id": "mirissa-vs-weligama-vs-hiriketiya-beach-guide",
+  "title": "Mirissa vs Weligama vs Hiriketiya: Best South Coast Beach",
+  "excerpt": "Compare Mirissa, Weligama, and Hiriketiya on Sri Lanka's South Coast. Find the best town for beginner surfing, swimming, cafes, families, or nightlife.",
+  "category": "surf",
+  "categoryLabel": "Beaches & Surf",
+  "image": "/images/exp-beach.jpg",
+  "date": "December 2026",
+  "readTime": "8 min read",
+  "author": "Pradeep Wickramasinghe",
+  "featured": false
+},
+  {
   "id": "yala-vs-udawalawe-vs-wilpattu-safari-guide",
   "title": "Yala vs Udawalawe vs Wilpattu: Best Sri Lanka Safari Guide",
   "excerpt": "Compare Yala, Udawalawe, and Wilpattu National Parks in Sri Lanka. Wildlife sightings, jeep crowd levels, best seasons, and which park fits your route.",
