@@ -32,6 +32,18 @@ interface BlogPost {
 
 const blogPosts: BlogPost[] = [
   {
+  "id": "colombo-airport-arrival-guide-visa-sim-currency",
+  "title": "Colombo Airport Arrival Guide (2027): Visa, SIM & Currency",
+  "excerpt": "Stress-free arrival guide for Bandaranaike International Airport (CMB): Sri Lanka ETA visa tips, best tourist SIM cards, ATMs, currency exchange, and pickup.",
+  "category": "guide",
+  "categoryLabel": "Travel Essentials",
+  "image": "/images/colombo-airport-taxi-vs-private-driver.jpg",
+  "date": "December 2026",
+  "readTime": "8 min read",
+  "author": "Kasun Perera",
+  "featured": false
+},
+  {
   "id": "mirissa-vs-weligama-vs-hiriketiya-beach-guide",
   "title": "Mirissa vs Weligama vs Hiriketiya: Best South Coast Beach",
   "excerpt": "Compare Mirissa, Weligama, and Hiriketiya on Sri Lanka's South Coast. Find the best town for beginner surfing, swimming, cafes, families, or nightlife.",
