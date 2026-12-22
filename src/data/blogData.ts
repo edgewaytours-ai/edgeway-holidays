@@ -27,6 +27,89 @@ export interface BlogPost {
 
 export const blogPostsData: BlogPost[] = [
   {
+  "slug": "tipping-private-driver-sri-lanka-etiquette",
+  "title": "Tipping a Private Driver in Sri Lanka: Etiquette & Guide",
+  "metaTitle": "Tipping a Private Driver in Sri Lanka (2027 Guide)",
+  "metaDescription": "Confused about tipping a private driver in Sri Lanka? Learn fair local etiquette, when to tip, driver accommodation rules, and how multi-day fees work.",
+  "category": "cost",
+  "categoryLabel": "Costs & Etiquette",
+  "image": "/images/hire-driver-in-sri-lanka.jpg",
+  "date": "December 2026",
+  "readTime": "7 min read",
+  "author": "Kasun Perera",
+  "authorRole": "Senior Route & Transfer Coordinator",
+  "featured": false,
+  "content": {
+    "intro": "One of the most common questions travelers ask before hiring a private chauffeur in Sri Lanka is how tipping and driver expenses actually work. Do you need to pay for your driver's meals and hotel room? Should you tip every day or at the end of the tour? And what currency do drivers prefer? Because Sri Lanka's private chauffeur system blends transport with personal guiding, understanding local etiquette ahead of time removes awkwardness and helps you budget honestly from day one.",
+    "sections": [
+      {
+        "heading": "1. Is Tipping a Private Driver Expected in Sri Lanka?",
+        "body": "Tipping is never legally mandatory in Sri Lanka, yet in the tourism industry it is a deeply appreciated way of thanking a chauffeur who has safely navigated hundreds of kilometers of mountain curves, guarded your luggage, helped coordinate tickets, and shared local insights throughout your holiday.",
+        "list": [
+          "Reward Genuine Service: Base your tip on safe driving, punctuality, vehicle cleanliness, friendliness, and helpfulness—never feel pressured to tip heavily if service fell short.",
+          "No Pushy Commission Stops: A professional chauffeur respects your schedule and never pressures you into unwanted gem or spice shops. Great, honest service is exactly what tipping rewards.",
+          "Airport Transfer vs. Multi-Day Tour: Short point-to-point airport drops usually involve a modest gesture of appreciation, whereas a dedicated 7-to-14-day chauffeur guide who acts as your island companion naturally warrants a more generous end-of-trip thank-you."
+        ]
+      },
+      {
+        "heading": "2. When and How to Give Your Tip",
+        "body": "A small detail in Sri Lankan culture makes handing over a tip feel warm, respectful, and natural.",
+        "list": [
+          "Tip at the End of the Trip: For multi-day itineraries, give your full tip in one lump sum at your final hotel or airport drop-off rather than handing out small notes every evening.",
+          "Use Clean Cash in an Envelope (or Folded Neatly): Presenting the tip in a small envelope with both hands or your right hand is considered especially polite in Sri Lankan etiquette.",
+          "Preferred Currency: Crisp Sri Lankan Rupees (LKR) are easiest for drivers to spend immediately, though clean, undamaged USD, EUR, or GBP banknotes are also happily accepted and easy to exchange at local banks."
+        ]
+      },
+      {
+        "heading": "3. Driver Accommodation & Meals: Who Pays on Multi-Day Tours?",
+        "body": "This is the single biggest point of confusion for first-time visitors booking a private car in Sri Lanka—and it is easy to clarify before you confirm your trip.",
+        "list": [
+          "All-Inclusive Agency Quotes: Established operators like Edgeway Holidays and Tours clearly specify whether driver meals and driver accommodation are already built into your daily tour rate, so you never have to calculate nightly extras.",
+          "How Driver Rooms Work at Sri Lankan Hotels: Most mid-range and luxury Sri Lankan hotels and resorts provide complimentary or low-cost 'driver quarters' on-site. When staying at smaller Airbnbs, private villas, or homestays without driver rooms, your driver arranges a nearby guesthouse—confirm upfront whether your quote already covers this.",
+          "Sharing a Coffee or Tea Stop: While drivers handle their own meals, offering to buy your chauffeur a cup of Ceylon tea or king coconut during a scenic break is a warm cultural gesture that builds wonderful rapport."
+        ]
+      },
+      {
+        "heading": "4. Tipping Etiquette Beyond Your Driver (Safaris, Guides & Porters)",
+        "body": "Throughout your Sri Lanka holiday, you will also meet local specialists outside your main chauffeur.",
+        "list": [
+          "4x4 Safari Jeep Drivers & Trackers: Safari jeep drivers in Yala, Udawalawe, Minneriya, or Wilpattu work independently from your main chauffeur; a small cash tip in LKR at the end of a respectful, safe game drive is customary.",
+          "Licensed Heritage Site Guides: If you hire a local archaeological guide at Sigiriya, Polonnaruwa, or Anuradhapura, agree on the guiding fee upfront and tip modestly if the tour was engaging.",
+          "Hotel Porters & Restaurants: Many Sri Lankan restaurants already include a 10% service charge on the bill (check the receipt), while small LKR notes are customary for luggage porters and room staff."
+        ]
+      },
+      {
+        "heading": "5. Questions to Confirm Before Booking Your Private Driver",
+        "body": "Asking four clear questions before you land ensures 100% transparent pricing with zero misunderstandings.",
+        "list": [
+          "Are fuel, highway tolls, and airport parking included in the quote?",
+          "Are the driver's meals and overnight accommodation covered in the agreed multi-day rate?",
+          "Is there a daily kilometer allowance, and how are extra detours handled?",
+          "What payment methods and currencies are accepted at pickup or completion?"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Should I tip my Sri Lanka private driver in LKR or USD?",
+        "a": "Both are welcome. Sri Lankan Rupees (LKR) are the most convenient for everyday spending, while clean, undamaged USD, EUR, or GBP bills can be easily exchanged at Sri Lankan banks."
+      },
+      {
+        "q": "Do I have to book a separate hotel room for my private driver?",
+        "a": "No. Most Sri Lankan hotels offer dedicated driver quarters, and on all-inclusive multi-day packages with Edgeway Holidays and Tours, your driver arranges their own nearby accommodation whenever a boutique villa or homestay does not provide driver quarters."
+      },
+      {
+        "q": "Should I tip every day or at the end of a multi-day tour?",
+        "a": "It is standard and most appreciated to give one combined tip at the end of your tour when your driver drops you at the airport or your final beach hotel."
+      },
+      {
+        "q": "Is it okay to ask my driver to eat lunch with us?",
+        "a": "You are always welcome to invite your driver, though many Sri Lankan chauffeurs politely prefer to eat in the local drivers' dining area so you can enjoy private family or couple time. A casual tea or king coconut stop together is always warmly received."
+      }
+    ]
+  }
+},
+  {
   "slug": "solo-female-travel-sri-lanka-safety-guide",
   "title": "Solo Female Travel in Sri Lanka: Honest Local Safety Guide",
   "metaTitle": "Solo Female Travel in Sri Lanka: Safety Guide (2027)",
