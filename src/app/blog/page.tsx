@@ -32,6 +32,18 @@ interface BlogPost {
 
 const blogPosts: BlogPost[] = [
   {
+  "id": "solo-female-travel-sri-lanka-safety-guide",
+  "title": "Solo Female Travel in Sri Lanka: Honest Local Safety Guide",
+  "excerpt": "Planning a solo female trip to Sri Lanka? Honest local safety tips, cultural etiquette, best regions, and how vetted private transport keeps travel stress-free.",
+  "category": "guide",
+  "categoryLabel": "Safety & Travel Tips",
+  "image": "/images/exp-local.jpg",
+  "date": "December 2026",
+  "readTime": "8 min read",
+  "author": "Ruwan Senanayake",
+  "featured": false
+},
+  {
   "id": "colombo-airport-arrival-guide-visa-sim-currency",
   "title": "Colombo Airport Arrival Guide (2027): Visa, SIM & Currency",
   "excerpt": "Stress-free arrival guide for Bandaranaike International Airport (CMB): Sri Lanka ETA visa tips, best tourist SIM cards, ATMs, currency exchange, and pickup.",
